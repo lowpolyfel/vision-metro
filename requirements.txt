@@ -1,0 +1,21 @@
+# --- Núcleo de visión ---
+opencv-python
+numpy
+Pillow
+
+# --- GUI ---
+# Tkinter ya viene en Python (paquete python3-tk en Debian)
+# No se instala con pip, pero asegúrate de tenerlo:
+# sudo apt install python3-tk
+# Además Pillow (PIL) ya está listado arriba.
+
+# --- Utilidades ---
+imutils
+
+# --- (opcional pero recomendado) ---
+# Si en el futuro implementas ArUco o auto-patterns, ya tendrás esto disponible
+opencv-contrib-python
+
+# --- (solo si usas virtualenv) ---
+# python3 -m venv .venv && source .venv/bin/activate
+
